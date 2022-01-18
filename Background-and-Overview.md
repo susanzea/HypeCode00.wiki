@@ -1,0 +1,3 @@
+HypeCode is a coding environment where a user can learn html by clicking on buttons that auto populate  in a file and render. The project would familiarize a user with HTML conceptually before having them worry about syntax. 
+
+The site features a text editor on the right accompanied by a series of buttons that autopopulate an HTML tag on click. On the left, there is an iframe that renders the code compiled from the editor. A user can save an HTML file and download it as well for external use within a software such as VS Code.
